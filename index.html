@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample 2 - VECTOR SQ IT Services</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link href="templatemo-electric-xtra.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Animated Grid Background -->
+    <div class="grid-bg"></div>
+    <div class="gradient-overlay"></div>
+    <div class="scanlines"></div>
+
+    <!-- Animated Shapes -->
+    <div class="shapes-container">
+        <div class="shape shape-circle"></div>
+        <div class="shape shape-triangle"></div>
+        <div class="shape shape-square"></div>
+    </div>
+
+    <!-- Floating Particles -->
+    <div id="particles"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo-link">
+                <svg class="logo-svg" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#FF5E00;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#00B2FF;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <polygon points="20,2 38,14 38,26 20,38 2,26 2,14" fill="none" stroke="url(#logoGradient)" stroke-width="2"/>
+                    <polygon points="20,8 32,16 32,24 20,32 8,24 8,16" fill="url(#logoGradient)" opacity="0.3"/>
+                    <circle cx="20" cy="20" r="3" fill="url(#logoGradient)"/>
+                </svg>
+                <span class="logo-text">SAMPLE 2</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#features" class="nav-link">Features</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="text-rotator">
+                <div class="text-set active">
+                    <h1 class="glitch-text" data-text="VECTOR SQ IT SERVICES">VECTOR SQ IT SERVICES</h1>
+                    <p class="subtitle">Crafting stunning websites that drive results</p>
+                </div>
+                <div class="text-set">
+                    <h1 class="glitch-text" data-text="DIGITAL EXCELLENCE">DIGITAL EXCELLENCE</h1>
+                    <p class="subtitle">Where creativity meets cutting-edge technology</p>
+                </div>
+                <div class="text-set">
+                    <h1 class="glitch-text" data-text="YOUR SUCCESS STORY">YOUR SUCCESS STORY</h1>
+                    <p class="subtitle">Building powerful online presence for your brand</p>
+                </div>
+            </div>
+        </div>
+        <div class="cta-container">
+            <a href="#features" class="cta-button cta-primary">Get Started</a>
+            <a href="#about" class="cta-button cta-secondary">Learn More</a>
+        </div>
+    </section>
+
+    <!-- Features Section with Tabs -->
+    <section class="features" id="features">
+        <h2 class="section-title">Core Features</h2>
+        <div class="features-container">
+            <div class="feature-tabs">
+                <div class="tab-item active" data-tab="performance">
+                    <span class="tab-icon">⚡</span>
+                    <span>Performance</span>
+                </div>
+                <div class="tab-item" data-tab="security">
+                    <span class="tab-icon">🔒</span>
+                    <span>Design</span>
+                </div>
+                <div class="tab-item" data-tab="network">
+                    <span class="tab-icon">🌐</span>
+                    <span>Responsive</span>
+                </div>
+                <div class="tab-item" data-tab="analytics">
+                    <span class="tab-icon">📊</span>
+                    <span>SEO</span>
+                </div>
+                <div class="tab-item" data-tab="integration">
+                    <span class="tab-icon">🔧</span>
+                    <span>Support</span>
+                </div>
+            </div>
+            <div class="feature-content">
+                <div class="content-panel active" id="performance">
+                    <h3>Lightning Fast Performance</h3>
+                    <p>Experience blazing speed with our optimized static websites. Built with clean code and best practices that deliver instant loading times and smooth user experiences across all devices.</p>
+                    <ul class="feature-list">
+                        <li>Optimized page load speeds</li>
+                        <li>Minimal HTTP requests</li>
+                        <li>Compressed assets and images</li>
+                        <li>Browser caching enabled</li>
+                    </ul>
+                </div>
+                <div class="content-panel" id="security">
+                    <h3>Modern Design Excellence</h3>
+                    <p>Your website deserves to stand out. We create visually stunning designs that capture attention and convert visitors into customers. Every element is carefully crafted to reflect your brand identity.</p>
+                    <ul class="feature-list">
+                        <li>Contemporary aesthetic design</li>
+                        <li>Brand-focused color schemes</li>
+                        <li>Intuitive user interfaces</li>
+                        <li>Engaging visual elements</li>
+                        <li>Professional typography</li>
+                    </ul>
+                </div>
+                <div class="content-panel" id="network">
+                    <h3>Fully Responsive Websites</h3>
+                    <p>Perfect display on every device from smartphones to large desktop screens. Your website adapts seamlessly to any screen size, ensuring optimal viewing experience for all users.</p>
+                    <ul class="feature-list">
+                        <li>Mobile-first development</li>
+                        <li>Tablet optimization</li>
+                        <li>Desktop perfection</li>
+                        <li>Cross-browser compatibility</li>
+                        <li>Retina display ready</li>
+                    </ul>
+                </div>
+                <div class="content-panel" id="analytics">
+                    <h3>Search Engine Optimized</h3>
+                    <p>Get found by your customers with our SEO-ready websites. We implement best practices for search engine visibility, helping your business rank higher and attract more organic traffic.</p>
+                    <ul class="feature-list">
+                        <li>Clean semantic HTML structure</li>
+                        <li>Optimized meta tags</li>
+                        <li>Fast loading speeds</li>
+                        <li>Mobile-friendly design</li>
+                        <li>Schema markup integration</li>
+                    </ul>
+                </div>
+                <div class="content-panel" id="integration">
+                    <h3>Dedicated Support</h3>
+                    <p>We're here for you every step of the way. From initial consultation to post-launch support, our team ensures your website continues to perform flawlessly and meets your evolving needs.</p>
+                    <ul class="feature-list">
+                        <li>Ongoing maintenance services</li>
+                        <li>Content updates available</li>
+                        <li>Technical support included</li>
+                        <li>Regular backups</li>
+                        <li>Performance monitoring</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h2 class="section-title">About VECTOR SQ</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <h2>Your Digital Success Partner</h2>
+                <p>At VECTOR SQ IT Services, we specialize in creating beautiful, high-performance static websites that help businesses establish a powerful online presence. Our passion is transforming your vision into reality through clean code and stunning design.</p>
+                <p>We understand that your website is often the first impression customers have of your business. That's why we focus on delivering websites that not only look amazing but also load quickly, function perfectly, and convert visitors into customers.</p>
+                <p>Whether you're a startup looking to make your mark or an established business ready to upgrade your web presence, we have the expertise and creativity to bring your ideas to life.</p>
+            </div>
+            <div class="about-visual">
+                <div class="about-graphic"></div>
+            </div>
+        </div>
+        
+        <!-- Second row with reversed layout -->
+        <div class="about-content" style="margin-top: 80px;">
+            <div class="about-visual">
+                <div class="about-graphic-alt">
+                    <div class="hexagon"></div>
+                    <div class="hexagon"></div>
+                    <div class="hexagon"></div>
+                </div>
+            </div>
+            <div class="about-text">
+                <h2>Quality & Commitment</h2>
+                <p>Our commitment to excellence drives everything we do. With years of experience in web design and development, we've helped countless businesses achieve their online goals through strategic design and thoughtful implementation.</p>
+                <p>We believe in the power of simplicity. Static websites offer the perfect balance of beauty, speed, and reliability. No complex systems, no unnecessary features – just clean, effective websites that work flawlessly and deliver results.</p>
+                <p>Ready to elevate your online presence? Let VECTOR SQ IT Services be your partner in digital success. Together, we'll create a website that showcases your brand and drives your business forward.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-container">
+            <div class="contact-form">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+            <div class="contact-info">
+                <h3>Connect With Us</h3>
+                <div class="info-item">
+                    <div class="info-icon">🌐</div>
+                    <div class="info-details">
+                        <h4>Website</h4>
+                        <p><a href="https://vectorsq.in/" target="_blank" rel="noopener">vectorsq.in</a></p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">📧</div>
+                    <div class="info-details">
+                        <h4>Email</h4>
+                        <p>info@vectorsq.in</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">📱</div>
+                    <div class="info-details">
+                        <h4>Phone</h4>
+                        <p>Contact us for details</p>
+                    </div>
+                </div>
+                <div class="map-container">
+                    <div class="map-placeholder">
+                        <p>Visit Our Website</p>
+                        <p style="font-size: 0.9rem; margin-top: 10px;"><a href="https://vectorsq.in/" target="_blank" rel="noopener">vectorsq.in</a></p>
+                    </div>
+                    <div class="map-overlay"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="#privacy">Privacy Policy</a>
+                <a href="#terms">Terms of Service</a>
+                <a href="https://vectorsq.in/" target="_blank" rel="noopener">Visit VECTOR SQ</a>
+            </div>
+            <p class="copyright">© 2025 VECTOR SQ IT Services. All rights reserved. Crafting digital excellence. | Sample Website 2</p>
+        </div>
+    </footer>
+<script src="templatemo-electric-scripts.js"></script>
+</body>
+</html>
